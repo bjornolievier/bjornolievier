@@ -4,6 +4,8 @@ I like to tinker with computers and use them to make life easier.
 
 I've learned a lot from others and want to pay it forward by sharing my discoveries here.
 
+Feel free to check out my [gists](https://gist.github.com/bjornolievier) and [repositories](https://github.com/bjornolievier?tab=repositories).
+
 <!--
 **bjornolievier/bjornolievier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
